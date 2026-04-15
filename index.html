@@ -1,0 +1,274 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sathyan G | Cloud Engineer Portfolio</title>
+  <meta
+    name="description"
+    content="Portfolio of Sathyan G, an AWS Certified Cloud Engineer specializing in AWS, GCP, migrations, CI/CD, monitoring, and secure cloud infrastructure."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="page-shell">
+    <header class="site-header">
+      <nav class="nav container" aria-label="Primary navigation">
+        <a class="brand" href="#top">Sathyan G</a>
+        <div class="nav-links">
+          <a href="#work">Work</a>
+          <a href="#projects">Projects</a>
+          <a href="#arsenal">Arsenal</a>
+          <a href="#skills">Skills</a>
+          <a href="#contact">Contact</a>
+        </div>
+      </nav>
+
+      <section id="top" class="hero container">
+        <div class="hero-copy reveal">
+          <p class="eyebrow">AWS Certified Solutions Architect Associate</p>
+          <p class="hero-name">Sathyan G</p>
+          <h1>Cloud Engineer</h1>
+          <p class="hero-role">AWS | GCP | Migration | Monitoring</p>
+          <p class="hero-text">
+            I am Sathyan G, a Chennai-based Cloud Engineer focused on AWS, Azure, and GCP infrastructure, CI/CD automation, Linux operations, monitoring, and cloud migrations with practical security controls.
+          </p>
+        </div>
+      </section>
+    </header>
+
+    <main>
+      <section id="work" class="section container">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Experience</p>
+          <h2>Cloud delivery work with production responsibility.</h2>
+        </div>
+
+        <div class="timeline">
+          <article class="timeline-card reveal">
+            <div class="timeline-meta">
+              <span>Apr 2025 - Present</span>
+              <strong>Ilios Digital</strong>
+            </div>
+            <div>
+              <h3>Cloud Engineer</h3>
+              <p>
+                Designed and deployed scalable AWS infrastructure for customer-facing applications and data platforms, including load balancers, SSL, high availability, CloudWatch monitoring, IAM, encryption, and multi-AZ patterns.
+              </p>
+              <ul>
+                <li>Delivered an IoT water resource monitoring platform using EC2 SFTP ingestion, Lambda, S3, DynamoDB, API Gateway, encryption, and audit logging.</li>
+                <li>Built a higher-education cloud hosting backend with EC2, RDS, S3, Auto Scaling Groups, ALB, Route 53, and CloudWatch dashboards.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="timeline-card reveal delay-1">
+            <div class="timeline-meta">
+              <span>May 2024 - Mar 2025</span>
+              <strong>Ilios Digital</strong>
+            </div>
+            <div>
+              <h3>Associate Cloud Engineer</h3>
+              <p>
+                Supported AWS, Azure, GCP, and core cloud infrastructure across compute, networking, storage, Linux administration, vulnerability assessment, OS patching, access controls, and daily operational monitoring.
+              </p>
+              <ul>
+                <li>Automated provisioning and managed Terraform state for both new and existing cloud resources.</li>
+                <li>Improved reliability, security, cost efficiency, and operations using AWS Well-Architected Framework practices.</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="projects" class="section container">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Projects</p>
+          <h2>Selected cloud projects.</h2>
+        </div>
+
+        <div class="project-grid">
+          <article class="project-card featured reveal">
+            <span class="tag">Migration Architecture</span>
+            <h3>AWS to GCP Migration with Cloud Build and Squid Proxy</h3>
+            <p>
+              Planned a controlled AWS-to-GCP migration workflow where Cloud Build connects to AWS, Azure, and on-prem environments through a Squid proxy. The pattern helps centralize outbound access, simplify network allowlisting, and improve visibility for cross-platform migration tasks.
+            </p>
+            <div class="stack-list">
+              <span>GCP Cloud Build</span>
+              <span>Squid Proxy</span>
+              <span>AWS</span>
+              <span>Azure</span>
+              <span>On-prem</span>
+            </div>
+          </article>
+
+          <article class="project-card reveal">
+            <span class="tag">GCP</span>
+            <h3>GCP to GCP Migration</h3>
+            <p>
+              Migrated Compute Engine workloads and data between GCP environments, configured VPCs, subnetworks, and firewall rules, then completed service validation to confirm operational readiness with minimal disruption.
+            </p>
+          </article>
+
+          <article class="project-card reveal delay-1">
+            <span class="tag">AWS Migration</span>
+            <h3>AWS to AWS Migration</h3>
+            <p>
+              Migrated EC2 instances and S3 data, reassigned Elastic IPs, updated Route 53 DNS records, protected transfers with encryption, minimized downtime, and coordinated stakeholder validation and handover.
+            </p>
+          </article>
+
+          <article class="project-card reveal delay-2">
+            <span class="tag">Observability</span>
+            <h3>Prometheus and Grafana Monitoring</h3>
+            <p>
+              Implemented centralized monitoring for Linux servers using Node Exporter, Prometheus scrape jobs, custom Grafana dashboards, and email/SNS alerting to improve infrastructure visibility and incident response.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section id="arsenal" class="section container arsenal-section">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Toolkit</p>
+          <h2>My Technical Arsenal.</h2>
+        </div>
+
+        <div class="arsenal-grid">
+          <article class="tool-card reveal">
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="AWS logo" />
+            <span>AWS</span>
+          </article>
+          <article class="tool-card reveal delay-1">
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/googlecloud/googlecloud-original.svg" alt="GCP logo" />
+            <span>GCP</span>
+          </article>
+          <article class="tool-card reveal delay-2">
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/azure/azure-original.svg" alt="Azure logo" />
+            <span>Azure</span>
+          </article>
+          <article class="tool-card reveal">
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="Git logo" />
+            <span>Git</span>
+          </article>
+          <article class="tool-card reveal delay-1">
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jenkins/jenkins-original.svg" alt="Jenkins logo" />
+            <span>Jenkins</span>
+          </article>
+          <article class="tool-card reveal delay-2">
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" alt="Docker logo" />
+            <span>Docker</span>
+          </article>
+          <article class="tool-card reveal">
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/terraform/terraform-original.svg" alt="Terraform logo" />
+            <span>Terraform</span>
+          </article>
+          <article class="tool-card reveal delay-1">
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/ansible/ansible-original.svg" alt="Ansible logo" />
+            <span>Ansible</span>
+          </article>
+          <article class="tool-card reveal delay-2">
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/prometheus/prometheus-original.svg" alt="Prometheus logo" />
+            <span>Prometheus</span>
+          </article>
+          <article class="tool-card reveal">
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/grafana/grafana-original.svg" alt="Grafana logo" />
+            <span>Grafana</span>
+          </article>
+          <article class="tool-card reveal delay-1">
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kubernetes/kubernetes-original.svg" alt="Kubernetes logo" />
+            <span>Kubernetes</span>
+          </article>
+          <article class="tool-card reveal delay-2">
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" alt="VS Code logo" />
+            <span>VS Code</span>
+          </article>
+          <article class="tool-card reveal">
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postman/postman-original.svg" alt="Postman logo" />
+            <span>Postman</span>
+          </article>
+          <article class="tool-card reveal delay-1">
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" alt="Linux logo" />
+            <span>Linux</span>
+          </article>
+        </div>
+      </section>
+
+      <section id="skills" class="section container skills-section">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Capabilities</p>
+          <h2>Practical cloud skills across build, migrate, and operate.</h2>
+        </div>
+
+        <div class="skills-grid">
+          <article class="skill-card reveal">
+            <h3>Cloud Platforms</h3>
+            <p>AWS, Microsoft Azure, Google Cloud Platform, EC2, RDS, S3, Lambda, DynamoDB, API Gateway, Route 53, CloudWatch, VPC, IAM, ALB, Auto Scaling, Cloud Build, Compute Engine.</p>
+          </article>
+          <article class="skill-card reveal delay-1">
+            <h3>DevOps and IaC</h3>
+            <p>Terraform, Jenkins, Docker, Kubernetes, Git, GitHub, YAML, CI/CD pipelines, infrastructure provisioning, state handling, repeatable deployment workflows.</p>
+          </article>
+          <article class="skill-card reveal delay-2">
+            <h3>Security and Operations</h3>
+            <p>Linux administration, user and access management, OS patching, vulnerability checks, security groups, encryption, firewall rules, audit logging, compliance support.</p>
+          </article>
+          <article class="skill-card reveal">
+            <h3>Monitoring</h3>
+            <p>Prometheus, Node Exporter, Grafana, Amazon CloudWatch, dashboards, alarms, SNS notifications, daily health checks, and performance visibility.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section container certification-strip reveal" aria-label="Certifications">
+        <div>
+          <p class="eyebrow">Certifications</p>
+          <h2>AWS certified and multi-cloud hands-on.</h2>
+        </div>
+        <div class="cert-list">
+          <span>AWS Certified Solutions Architect - Associate</span>
+          <span>AWS Certified Cloud Practitioner</span>
+        </div>
+      </section>
+
+      <section id="contact" class="section container contact-section reveal">
+        <p class="eyebrow">Contact</p>
+        <h2>Get in Touch Now</h2>
+        <p>
+          I am open to cloud engineering opportunities and project conversations across AWS, Azure, GCP, DevOps, and production operations.
+        </p>
+        <div class="contact-actions">
+          <a class="contact-link" href="mailto:sathyang52@gmail.com" aria-label="Email Sathyan G">
+            <svg aria-hidden="true" viewBox="0 0 24 24">
+              <path d="M3.75 5.25h16.5v13.5H3.75V5.25Zm1.6 1.5L12 12.1l6.65-5.35H5.35Zm13.4 10.5V8.68l-6.28 5.05a.75.75 0 0 1-.94 0L5.25 8.68v8.57h13.5Z" />
+            </svg>
+            <span>sathyang52@gmail.com</span>
+          </a>
+          <a class="contact-link" href="tel:+917373391103" aria-label="Call Sathyan G">
+            <svg aria-hidden="true" viewBox="0 0 24 24">
+              <path d="M6.62 10.79c1.35 2.65 3.54 4.84 6.19 6.19l2.07-2.07a.9.9 0 0 1 .92-.22c1.01.33 2.1.51 3.2.51a.85.85 0 0 1 .85.85v3.28a.85.85 0 0 1-.85.85C10.6 20.18 3.82 13.4 3.82 5a.85.85 0 0 1 .85-.85h3.28A.85.85 0 0 1 8.8 5c0 1.1.18 2.19.51 3.2a.9.9 0 0 1-.22.92l-2.47 1.67Z" />
+            </svg>
+            <span>+91 7373391103</span>
+          </a>
+          <a class="contact-link" href="https://www.linkedin.com/in/sathyan-g" target="_blank" rel="noreferrer" aria-label="Open LinkedIn profile">
+            <svg aria-hidden="true" viewBox="0 0 24 24">
+              <path d="M6.7 8.95H3.85v10.2H6.7V8.95ZM5.28 4.85a1.65 1.65 0 1 0 0 3.3 1.65 1.65 0 0 0 0-3.3Zm13.87 8.45c0-2.9-1.55-4.58-3.92-4.58-1.67 0-2.58.92-3.02 1.57V8.95H9.47v10.2h2.85v-5.08c0-1.34.64-2.2 1.83-2.2 1.08 0 1.65.77 1.65 2.2v5.08h2.85V13.3Z" />
+            </svg>
+            <span>LinkedIn</span>
+          </a>
+          <span class="contact-link">
+            <svg aria-hidden="true" viewBox="0 0 24 24">
+              <path d="M12 21.2 7.55 16.4C5.83 14.55 5 12.9 5 11.05a7 7 0 1 1 14 0c0 1.85-.83 3.5-2.55 5.35L12 21.2Zm0-8.35a2.1 2.1 0 1 0 0-4.2 2.1 2.1 0 0 0 0 4.2Z" />
+            </svg>
+            <span>Chennai, India</span>
+          </span>
+        </div>
+      </section>
+    </main>
+  </div>
+</body>
+</html>
